@@ -1,0 +1,13 @@
+{
+  "anio_inicio": 2006,
+  "anio_historial_para_variables": 2003,
+  "umbral_sesion_atipica": 1.05,
+  "umbral_vuelta_no_representativa_pct": 7.0,
+  "ventana_forma_reciente": 5,
+  "division_temporal": {
+    "entrenamiento": "2006-2022",
+    "prueba": "2023-2024"
+  },
+  "n_sesiones_2006_2024": 374,
+  "n_tiempos_q3": 3629
+}

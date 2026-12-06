@@ -1,0 +1,31 @@
+{
+  "modelo_piloto": "Gradient Boosting (ajustado)",
+  "modelo_sesion": "Random Forest",
+  "entrenamiento": "2006-2022 (sin sesiones atípicas)",
+  "validacion_cruzada": "ventana creciente, validación en [2018, 2019, 2020, 2021, 2022]",
+  "hiperparametros_piloto": {
+    "min_samples_leaf": 40,
+    "max_iter": 200,
+    "max_depth": 4,
+    "loss": "absolute_error",
+    "learning_rate": 0.02,
+    "l2_regularization": 1.0
+  },
+  "cv_piloto_MAE_pct": {
+    "Gradient Boosting (ajustado)": 0.3821,
+    "Random Forest (ajustado)": 0.393,
+    "Ridge (ajustado)": 0.3965,
+    "Ridge": 0.3983,
+    "Regresión Lineal": 0.3991,
+    "Random Forest": 0.4029,
+    "Gradient Boosting": 0.4136,
+    "XGBoost": 0.4194,
+    "Línea base ingenua": 0.6445
+  },
+  "cv_sesion_MAE_pct": {
+    "Random Forest": 1.5244,
+    "Línea base ingenua": 1.5377,
+    "Gradient Boosting": 1.5802,
+    "Ridge": 1.6806
+  }
+}

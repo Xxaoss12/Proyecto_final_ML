@@ -1,0 +1,12 @@
+{
+  "modelo_sesion": "Random Forest",
+  "modelo_piloto": "Gradient Boosting (ajustado)",
+  "prueba": "2023-2024",
+  "MAE_gap_pct_secas": 0.3901,
+  "MAE_gap_pct_linea_base": 0.4869,
+  "MAE_s_secas": 1.2449,
+  "RMSE_s_secas": 1.8407,
+  "MAE_s_todas": 1.9688,
+  "MAE_s_linea_base_secas": 1.2711,
+  "MAE_s_en_vivo_secas": 0.5496
+}
