@@ -123,8 +123,8 @@ mi-proyecto/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/<tu-usuario>/<tu-repositorio>.git
-cd <tu-repositorio>
+git clone https://github.com/Xxaoss12/Proyecto_final_ML.git
+cd Proyecto_final_ML
 ```
 
 ### 2. Crear el entorno e instalar dependencias
